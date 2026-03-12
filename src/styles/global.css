@@ -1,0 +1,59 @@
+/* ── Bühler Design Tokens ── */
+:root {
+  --buhler-teal:        #009a93;
+  --buhler-teal-dark:   #007d77;
+  --buhler-teal-light:  #e6f7f6;
+  --buhler-teal-mid:    #b3e4e2;
+
+  --neutral-900: #1a1a1a;
+  --neutral-800: #2d2d2d;
+  --neutral-600: #555555;
+  --neutral-400: #999999;
+  --neutral-200: #e0e0e0;
+  --neutral-100: #f2f2f2;
+  --neutral-50:  #f8f8f8;
+  --white:       #ffffff;
+
+  --header-height: 60px;
+  --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  --shadow-card: 0 2px 8px rgba(0,0,0,0.08);
+  --shadow-hover: 0 4px 16px rgba(0,0,0,0.14);
+  --radius: 4px;
+  --transition: 180ms ease;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  font-size: 14px;
+  color: var(--neutral-900);
+  background: var(--neutral-100);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; }
+a   { color: inherit; text-decoration: none; }
+button { cursor: pointer; font-family: var(--font); border: none; background: none; }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* page wrapper — offset for fixed header */
+.page {
+  padding-top: calc(var(--header-height) + 24px);
+  padding-bottom: 60px;
+  min-height: 100vh;
+}
+
+/* page transitions */
+.page-enter-active, .page-leave-active {
+  transition: opacity 200ms ease, transform 200ms ease;
+}
+.page-enter-from { opacity: 0; transform: translateY(8px); }
+.page-leave-to   { opacity: 0; }
